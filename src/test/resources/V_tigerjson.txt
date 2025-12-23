@@ -1,0 +1,7 @@
+{
+"browser":"chrome",
+"password":"admin",
+"username":"tiger"
+"url":"http://localhost:8888/",
+"timeouts":"10"
+}
